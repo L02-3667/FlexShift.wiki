@@ -1,0 +1,119 @@
+# Home — Project Overview
+
+## 1) Tên dự án
+- **Tên dự án:** <FlexShift / tên dự án của bạn>
+- **Khẩu hiệu:** <1 câu ngắn, dễ nhớ>
+- **Dòng mô tả (1 dòng):** <VD: Nền tảng quản lý ca làm linh hoạt cho cửa hàng vừa và nhỏ>
+
+---
+
+## 2) Mục đích & Mục tiêu
+
+### 2.1 Mục đích
+<Viết 2–4 dòng: dự án giải quyết vấn đề gì, cho ai, trong bối cảnh nào.>
+
+### 2.2 Mục tiêu
+- G1: <Mục tiêu 1 — đo được nếu có>
+- G2: <Mục tiêu 2>
+- G3: <Mục tiêu 3>
+
+### 2.3 Ngoài phạm vi
+- NG1: <Không làm gì để tránh phình phạm vi>
+- NG2: <...>
+
+---
+
+# 3) Nghiên cứu thị trường
+
+## 3.1 Tìm 5 sản phẩm tương tự
+> Mỗi sản phẩm: mô tả 1–2 câu + liên kết.
+
+1) **<Sản phẩm A>**
+   - Mô tả: <...>
+   - Liên kết: <...>
+
+2) **<Sản phẩm B>**
+   - Mô tả: <...>
+   - Liên kết: <...>
+
+3) **<Sản phẩm C>**
+   - Mô tả: <...>
+   - Liên kết: <...>
+
+4) **<Sản phẩm D>**
+   - Mô tả: <...>
+   - Liên kết: <...>
+
+5) **<Sản phẩm E>**
+   - Mô tả: <...>
+   - Liên kết: <...>
+
+---
+
+## 3.2 Bảng so sánh
+| Tiêu chí | <Dự án> | <A> | <B> | <C> | <D> | <E> |
+|---|---|---|---|---|---|---|
+| Đối tượng sử dụng | <...> | <...> | <...> | <...> | <...> | <...> |
+| Chức năng cốt lõi | <...> | <...> | <...> | <...> | <...> | <...> |
+| Quản lý lịch/ca | ✅/❌ | ✅/❌ | ✅/❌ | ✅/❌ | ✅/❌ | ✅/❌ |
+| Thông báo/nhắc việc | ✅/❌ | ✅/❌ | ✅/❌ | ✅/❌ | ✅/❌ | ✅/❌ |
+| Báo cáo | ✅/❌ | ✅/❌ | ✅/❌ | ✅/❌ | ✅/❌ | ✅/❌ |
+| Dễ sử dụng | <Cao/Vừa/Thấp> | ... | ... | ... | ... | ... |
+| Giá/chi phí | <Miễn phí/Freemium/...> | ... | ... | ... | ... | ... |
+| Điểm khác biệt | <...> | <...> | <...> | <...> | <...> | <...> |
+
+---
+
+## 3.3 Nhận xét (cơ hội / khoảng trống thị trường)
+- **Nhận xét 1:** <VD: sản phẩm A mạnh nhưng quá phức tạp cho cửa hàng nhỏ>
+- **Nhận xét 2:** <VD: thiếu tính năng X cho nhóm Y>
+- **Nhận xét 3:** <VD: trải nghiệm chưa phù hợp kiểu “ưu tiên điện thoại”>
+- **Cơ hội:** <Tóm lại: dự án của bạn “chen” vào chỗ nào và vì sao thắng?>
+
+---
+
+# 4) Mô hình kinh doanh (Business Model Canvas)
+> Bạn có thể chọn dạng bảng (dễ chấm hơn).
+
+| Khối | Nội dung |
+|---|---|
+| **Phân khúc khách hàng** | <Ai dùng chính? Ai trả tiền?> |
+| **Giá trị đề xuất** | <Giá trị cốt lõi: nhanh hơn / rẻ hơn / tiện hơn?> |
+| **Kênh tiếp cận** | <Web / Mobile / Mạng xã hội / Cửa hàng ứng dụng / ...> |
+| **Quan hệ khách hàng** | <Tự phục vụ / Hỗ trợ / Cộng đồng / ...> |
+| **Nguồn doanh thu** | <Thu phí gì? gói? hoa hồng?> |
+| **Nguồn lực chính** | <Con người / máy chủ / dữ liệu / đối tác...> |
+| **Hoạt động chính** | <Xây sản phẩm / vận hành / marketing / hỗ trợ...> |
+| **Đối tác chính** | <Thanh toán / nhà cung cấp / ...> |
+| **Cơ cấu chi phí** | <Hạ tầng / nhân sự / marketing / vận hành...> |
+
+---
+
+# 5) Tính năng MVP
+
+## 5.1 Ma trận Tác động – Công sức (ưu tiên tính năng)
+> Quy ước: **Tác động (Impact)** (1–5), **Công sức (Effort)** (1–5).  
+> Ưu tiên: **Tác động cao + Công sức thấp** làm trước.
+
+| Tính năng | Tác động (1-5) | Công sức (1-5) | Mức ưu tiên | Ghi chú |
+|---|---:|---:|---|---|
+| F1: <...> |  |  | <P0/P1/P2> | <...> |
+| F2: <...> |  |  |  |  |
+| F3: <...> |  |  |  |  |
+| F4: <...> |  |  |  |  |
+| F5: <...> |  |  |  |  |
+
+**Kết luận MVP (Top P0):**
+- P0.1: <...>
+- P0.2: <...>
+- P0.3: <...>
+
+---
+
+## 5.2 Giải thích vì sao chọn các tính năng này
+- **Vì sao P0.1?** <gắn với nhận xét/mục tiêu nào + lý do tác động cao>
+- **Vì sao P0.2?** <...>
+- **Vì sao P0.3?** <...>
+- **Những tính năng để sau (P1/P2):** <...> (vì công sức cao/ít cần ngay)
+
+# 6) User Flows (2 luồng chính)
