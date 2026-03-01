@@ -10,12 +10,12 @@
 ## 2) Mục đích & Mục tiêu
 
 ### 2.1 Mục đích
-FlexShift giải quyết bài toán xung đột lịch học và lịch làm của sinh viên part-time tại các quán nhỏ. Thay vì phải nhắn tin qua lại phức tạp trong các group chat, ứng dụng cung cấp một nền tảng tập trung để sinh viên chủ động đăng ký ca trống, gửi yêu cầu đổi ca và nhận thông báo nhắc lịch, giúp tối ưu hóa thời gian cá nhân và đảm bảo trách nhiệm với công việc.
+FlexShift giải quyết bài toán xung đột lịch học và lịch làm của sinh viên part-time. Thay vì phải nhắn tin qua lại phức tạp trong các group chat, ứng dụng cung cấp một nền tảng tập trung để sinh viên chủ động đăng ký ca trống, gửi yêu cầu đổi ca và nhận thông báo nhắc lịch, giúp tối ưu hóa thời gian cá nhân và đảm bảo trách nhiệm với công việc.
 
 ### 2.2 Mục tiêu
-- G1: <Mục tiêu 1 — đo được nếu có>
-- G2: <Mục tiêu 2>
-- G3: <Mục tiêu 3>
+- G1: Cho phép nhân viên hoàn tất đăng ký lịch làm tuần mới chỉ với 3-5 thao tác chạm trên điện thoại.
+- G2: Xây dựng quy trình giúp sinh viên tự tìm người thay thế khi có lịch học đột xuất, giảm gánh nặng liên lạc cho chủ quản.
+- G3: Cung cấp giao diện lịch cá nhân hóa, giúp sinh viên quản lý cân bằng giữa việc học và việc làm ngay trên thiết bị di động.
 
 ### 2.3 Ngoài phạm vi
 - NG1: <Không làm gì để tránh phình phạm vi>
