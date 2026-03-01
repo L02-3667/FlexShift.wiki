@@ -1,16 +1,16 @@
 # Home — Project Overview
 
 ## 1) Tên dự án
-- **Tên dự án:** <FlexShift / tên dự án của bạn>
-- **Khẩu hiệu:** <1 câu ngắn, dễ nhớ>
-- **Dòng mô tả (1 dòng):** <VD: Nền tảng quản lý ca làm linh hoạt cho cửa hàng vừa và nhỏ>
+- **Tên dự án:** FlexShift 
+- **Khẩu hiệu / Slogan:** Đổi ca trong tầm tay, đi làm không lo nghĩ
+- **Dòng mô tả (1 dòng):** Ứng dụng hỗ trợ đăng ký và trao đổi ca làm dành cho sinh viên làm thêm
 
 ---
 
 ## 2) Mục đích & Mục tiêu
 
 ### 2.1 Mục đích
-<Viết 2–4 dòng: dự án giải quyết vấn đề gì, cho ai, trong bối cảnh nào.>
+FlexShift giải quyết bài toán xung đột lịch học và lịch làm của sinh viên part-time tại các quán nhỏ. Thay vì phải nhắn tin qua lại phức tạp trong các group chat, ứng dụng cung cấp một nền tảng tập trung để sinh viên chủ động đăng ký ca trống, gửi yêu cầu đổi ca và nhận thông báo nhắc lịch, giúp tối ưu hóa thời gian cá nhân và đảm bảo trách nhiệm với công việc.
 
 ### 2.2 Mục tiêu
 - G1: <Mục tiêu 1 — đo được nếu có>
