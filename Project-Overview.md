@@ -16,6 +16,9 @@ FlexShift giải quyết bài toán xung đột lịch học và lịch làm c�
 - G1: Cho phép nhân viên hoàn tất đăng ký lịch làm tuần mới chỉ với 3-5 thao tác chạm trên điện thoại.
 - G2: Xây dựng quy trình giúp sinh viên tự tìm người thay thế khi có lịch học đột xuất, giảm gánh nặng liên lạc cho chủ quản.
 - G3: Cung cấp giao diện lịch cá nhân hóa, giúp sinh viên quản lý cân bằng giữa việc học và việc làm ngay trên thiết bị di động.
+- G2:
+- G2:
+- G2:
 
 ### 2.3 Ngoài phạm vi
 - NG1: <Không làm gì để tránh phình phạm vi>
