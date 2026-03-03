@@ -30,9 +30,9 @@ FlexShift giải quyết bài toán xung đột lịch học và lịch làm c�
 
 ---
 
-# 3) Nghiên cứu thị trường
+## 3) Nghiên cứu thị trường
 
-## 3.1 Tìm 5 sản phẩm tương tự
+### 3.1 Tìm 5 sản phẩm tương tự
 > Mỗi sản phẩm: mô tả 1–2 câu + liên kết.
 
 1) **<Sản phẩm A>**
@@ -57,7 +57,7 @@ FlexShift giải quyết bài toán xung đột lịch học và lịch làm c�
 
 ---
 
-## 3.2 Bảng so sánh
+### 3.2 Bảng so sánh
 | Tiêu chí | <Dự án> | <A> | <B> | <C> | <D> | <E> |
 |---|---|---|---|---|---|---|
 | Đối tượng sử dụng | <...> | <...> | <...> | <...> | <...> | <...> |
@@ -71,7 +71,7 @@ FlexShift giải quyết bài toán xung đột lịch học và lịch làm c�
 
 ---
 
-## 3.3 Nhận xét (cơ hội / khoảng trống thị trường)
+### 3.3 Nhận xét (cơ hội / khoảng trống thị trường)
 - **Nhận xét 1:** <VD: sản phẩm A mạnh nhưng quá phức tạp cho cửa hàng nhỏ>
 - **Nhận xét 2:** <VD: thiếu tính năng X cho nhóm Y>
 - **Nhận xét 3:** <VD: trải nghiệm chưa phù hợp kiểu “ưu tiên điện thoại”>
@@ -79,7 +79,7 @@ FlexShift giải quyết bài toán xung đột lịch học và lịch làm c�
 
 ---
 
-# 4) Mô hình kinh doanh (Business Model Canvas)
+## 4) Mô hình kinh doanh (Business Model Canvas)
 > Bạn có thể chọn dạng bảng (dễ chấm hơn).
 
 | Khối | Nội dung |
@@ -96,9 +96,9 @@ FlexShift giải quyết bài toán xung đột lịch học và lịch làm c�
 
 ---
 
-# 5) Tính năng MVP
+## 5) Tính năng MVP
 
-## 5.1 Ma trận Tác động – Công sức (ưu tiên tính năng)
+### 5.1 Ma trận Tác động – Công sức (ưu tiên tính năng)
 > Quy ước: **Tác động (Impact)** (1–5), **Công sức (Effort)** (1–5).  
 > Ưu tiên: **Tác động cao + Công sức thấp** làm trước.
 
@@ -117,10 +117,10 @@ FlexShift giải quyết bài toán xung đột lịch học và lịch làm c�
 
 ---
 
-## 5.2 Giải thích vì sao chọn các tính năng này
+### 5.2 Giải thích vì sao chọn các tính năng này
 - **Vì sao P0.1?** <gắn với nhận xét/mục tiêu nào + lý do tác động cao>
 - **Vì sao P0.2?** <...>
 - **Vì sao P0.3?** <...>
 - **Những tính năng để sau (P1/P2):** <...> (vì công sức cao/ít cần ngay)
 
-# 6) User Flows (2 luồng chính)
+## 6) User Flows (2 luồng chính)
