@@ -80,20 +80,8 @@ FlexShift giải quyết bài toán xung đột lịch học và lịch làm c�
 ---
 
 ## 4) Mô hình kinh doanh (Business Model Canvas)
-> Bạn có thể chọn dạng bảng (dễ chấm hơn).
 
-| Khối | Nội dung |
-|---|---|
-| **Phân khúc khách hàng** | <Ai dùng chính? Ai trả tiền?> |
-| **Giá trị đề xuất** | <Giá trị cốt lõi: nhanh hơn / rẻ hơn / tiện hơn?> |
-| **Kênh tiếp cận** | <Web / Mobile / Mạng xã hội / Cửa hàng ứng dụng / ...> |
-| **Quan hệ khách hàng** | <Tự phục vụ / Hỗ trợ / Cộng đồng / ...> |
-| **Nguồn doanh thu** | <Thu phí gì? gói? hoa hồng?> |
-| **Nguồn lực chính** | <Con người / máy chủ / dữ liệu / đối tác...> |
-| **Hoạt động chính** | <Xây sản phẩm / vận hành / marketing / hỗ trợ...> |
-| **Đối tác chính** | <Thanh toán / nhà cung cấp / ...> |
-| **Cơ cấu chi phí** | <Hạ tầng / nhân sự / marketing / vận hành...> |
-
+![Business Model](https://github.com/L02-3667/FlexShift/blob/main/wiki_images/Screenshot%202026-03-04%20204952.png)
 ---
 
 ## 5) Tính năng MVP
