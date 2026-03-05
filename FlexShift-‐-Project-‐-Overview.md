@@ -24,10 +24,6 @@ FlexShift giải quyết bài toán xung đột lịch học và lịch làm c�
 - G9: Cung cấp bảng tổng kết số giờ đã làm việc trong tuần/tháng giúp sinh viên tự đối soát và quản lý thu nhập cá nhân dễ dàng.
 - G10:
 
-### 2.3 Ngoài phạm vi
-- NG1: <Không làm gì để tránh phình phạm vi>
-- NG2: <...>
-
 ---
 
 ## 3) Nghiên cứu thị trường
