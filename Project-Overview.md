@@ -112,32 +112,45 @@ FlexShift giải quyết bài toán xung đột lịch học và lịch làm c�
 ---
 
 ## 5) Tính năng MVP
-
-### 5.1 Ma trận Tác động – Công sức (ưu tiên tính năng)
-> Quy ước: **Tác động (Impact)** (1–5), **Công sức (Effort)** (1–5).  
-> Ưu tiên: **Tác động cao + Công sức thấp** làm trước.
-
-| Tính năng | Tác động (1-5) | Công sức (1-5) | Mức ưu tiên | Ghi chú |
-|---|---:|---:|---|---|
-| F1: <...> |  |  | <P0/P1/P2> | <...> |
-| F2: <...> |  |  |  |  |
-| F3: <...> |  |  |  |  |
-| F4: <...> |  |  |  |  |
-| F5: <...> |  |  |  |  |
-
-**Kết luận MVP (Top P0):**
-- P0.1: <...>
-- P0.2: <...>
-- P0.3: <...>
+### 5.1 Danh sách các tính năng MVP
+Dựa trên mục tiêu của ứng dụng SmartShift là hỗ trợ nhân viên part-time đăng ký và quản lý ca làm linh hoạt tại các quán nhỏ, các tính năng cốt lõi được xác định cho phiên bản MVP bao gồm:
+* Đăng ký / Đăng nhập tài khoản
+* Xem lịch ca cá nhân
+* Xem danh sách ca trống
+* Đăng ký ca làm
+* Chủ quán xác nhận yêu cầu đăng ký ca
+* Xem lịch ca theo ngày (dành cho chủ quán)
 
 ---
 
-### 5.2 Giải thích vì sao chọn các tính năng này
-- **Vì sao P0.1?** <gắn với nhận xét/mục tiêu nào + lý do tác động cao>
-- **Vì sao P0.2?** <...>
-- **Vì sao P0.3?** <...>
-- **Những tính năng để sau (P1/P2):** <...> (vì công sức cao/ít cần ngay)
+### 5.2 Ma trận Impact – Effort
+Để xác định mức độ ưu tiên phát triển, các tính năng được đánh giá dựa trên:
+* **Impact:** mức độ giải quyết vấn đề quản lý ca làm
+* **Effort:** độ phức tạp khi phát triển
 
+| Tính năng | Impact | Effort | Mức ưu tiên |
+|---|---|---|---|
+| Đăng ký / Đăng nhập | Cao | Thấp | MVP |
+| Xem lịch ca cá nhân | Cao | Thấp | MVP |
+| Xem ca trống | Cao | Thấp | MVP |
+| Đăng ký ca làm | Cao | Thấp | MVP |
+| Chủ quán xác nhận ca | Cao | Trung bình | MVP |
+| Xem lịch ca theo ngày | Trung bình | Thấp | MVP |
+| Đổi ca | Trung bình | Cao | Phiên bản sau |
+| Thông báo thay đổi ca | Trung bình | Cao | Phiên bản sau |
+| Chat nội bộ | Thấp | Cao | Phiên bản sau |
+
+---
+
+### 5.3 Giải thích lý do chọn các tính năng MVP
+
+Các tính năng được lựa chọn cho phiên bản MVP nhằm giải quyết trực tiếp vấn đề chính của hệ thống là quản lý và đăng ký ca làm cho nhân viên part-time.
+
+* Trước hết, chức năng đăng ký / đăng nhập giúp hệ thống xác định người dùng và phân quyền giữa nhân viên và chủ quán. 
+* Chức năng xem lịch ca cá nhân giúp nhân viên theo dõi lịch làm việc của mình và tránh trùng lịch học. 
+* Tính năng xem ca trống và đăng ký ca cho phép nhân viên chủ động lựa chọn ca làm phù hợp mà không cần trao đổi qua tin nhắn như cách quản lý truyền thống. 
+* Bên cạnh đó, chức năng chủ quán xác nhận ca đảm bảo việc phân công ca làm được kiểm soát và tránh tình trạng thiếu hoặc dư nhân sự. 
+* Các tính năng như đổi ca, thông báo thay đổi ca hoặc chat nội bộ được xem là các tính năng mở rộng và sẽ được phát triển trong các phiên bản sau do yêu cầu kỹ thuật phức tạp hơn.
 ## 6) User Flows (2 luồng chính)
 **User Interaction Flow – Approve Shift Request**
 
