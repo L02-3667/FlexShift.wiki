@@ -139,20 +139,42 @@ FlexShift giải quyết bài toán xung đột lịch học và lịch làm c�
 - **Những tính năng để sau (P1/P2):** <...> (vì công sức cao/ít cần ngay)
 
 ## 6) User Flows (2 luồng chính)
-flowchart TD
+**User Interaction Flow – Approve Shift Request**
 
-A["Bắt đầu"] --> B["Mở ứng dụng FlexShift"]
-B --> C["Đăng nhập"]
-C --> D["Trang quản lý ca"]
-D --> E["Xem danh sách yêu cầu đăng ký ca"]
-E --> F["Chọn yêu cầu"]
-F --> G["Kiểm tra lịch làm"]
-G --> H{"Phê duyệt yêu cầu?"}
+Quy trình này mô tả cách chủ quán phê duyệt yêu cầu đăng ký ca làm từ nhân viên.
+```mermaid
+graph TD
+    A["Bắt đầu"] --> B["Mở ứng dụng FlexShift"]
+    B --> C["Đăng nhập"]
+    C --> D["Trang quản lý ca"]
+    D --> E["Xem danh sách yêu cầu đăng ký ca"]
+    E --> F["Chọn yêu cầu"]
+    F --> G["Kiểm tra lịch làm"]
+    G --> H{"Phê duyệt yêu cầu?"}
+    H -- "Đồng ý" --> I["Cập nhật lịch ca"]
+    H -- "Từ chối" --> J["Yêu cầu bị từ chối"]
+    I --> K["Thông báo cho nhân viên"]
+    J --> K
+    K --> L["Kết thúc"]
+```
+**User Interaction Flow – Register Shift**
 
-H -- "Đồng ý" --> I["Cập nhật lịch ca"]
-H -- "Từ chối" --> J["Yêu cầu bị từ chối"]
+Quy trình mô tả cách nhân viên đăng ký ca làm trong ứng dụng FlexShift.
+```mermaid
+graph TD
+A[Start] --> B[Mở ứng dụng FlexShift]
+B --> C[Đăng nhập / Đăng ký]
+C --> D[Trang chủ]
+D --> E[Xem danh sách ca trống]
+E --> F[Chọn ca muốn đăng ký]
+F --> G[Đăng ký ca]
+G --> H[Gửi yêu cầu đến chủ quản]
+H --> I{Chủ quản phê duyệt}
 
-I --> K["Thông báo cho nhân viên"]
-J --> K
+I -- Có --> J[Ca được thêm vào lịch làm]
+I -- Không --> K[Yêu cầu bị từ chối]
 
-K --> L["Kết thúc"]
+J --> L[End]
+K --> L
+
+```
