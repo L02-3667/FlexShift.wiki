@@ -139,3 +139,20 @@ FlexShift giải quyết bài toán xung đột lịch học và lịch làm c�
 - **Những tính năng để sau (P1/P2):** <...> (vì công sức cao/ít cần ngay)
 
 ## 6) User Flows (2 luồng chính)
+flowchart TD
+
+A["Bắt đầu"] --> B["Mở ứng dụng FlexShift"]
+B --> C["Đăng nhập"]
+C --> D["Trang quản lý ca"]
+D --> E["Xem danh sách yêu cầu đăng ký ca"]
+E --> F["Chọn yêu cầu"]
+F --> G["Kiểm tra lịch làm"]
+G --> H{"Phê duyệt yêu cầu?"}
+
+H -- "Đồng ý" --> I["Cập nhật lịch ca"]
+H -- "Từ chối" --> J["Yêu cầu bị từ chối"]
+
+I --> K["Thông báo cho nhân viên"]
+J --> K
+
+K --> L["Kết thúc"]
