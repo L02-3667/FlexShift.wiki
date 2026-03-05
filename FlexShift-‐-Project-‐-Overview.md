@@ -2,7 +2,7 @@
 
 ## 1) Tên dự án
 - **Tên dự án:** FlexShift 
-- **Khẩu hiệu / Slogan:** Đổi ca trong tầm tay, đi làm không lo nghĩ
+- **Khẩu hiệu / Slogan:** Nhận ca nhanh - Duyệt ca rõ - Không còn trôi lịch
 - **Dòng mô tả (1 dòng):** Ứng dụng hỗ trợ đăng ký và trao đổi ca làm dành cho sinh viên làm thêm
 
 ---
@@ -10,7 +10,7 @@
 ## 2) Mục đích & Mục tiêu
 
 ### 2.1 Mục đích
-FlexShift giải quyết bài toán xung đột lịch học và lịch làm của sinh viên part-time. Thay vì phải nhắn tin qua lại phức tạp trong các group chat, ứng dụng cung cấp một nền tảng tập trung để sinh viên chủ động đăng ký ca trống, gửi yêu cầu đổi ca và nhận thông báo nhắc lịch, giúp tối ưu hóa thời gian cá nhân và đảm bảo trách nhiệm với công việc.
+FlexShift Mobile được xây dựng nhằm giải quyết tình trạng quản lý và điều phối ca làm còn rời rạc tại các cửa hàng nhỏ có nhiều nhân viên part-time. Trong thực tế, việc đăng ký ca trống, xin nghỉ hoặc đổi ca thường được thực hiện qua các nhóm chat, khiến thông tin dễ bị trôi, thiếu minh bạch và phát sinh nhầm lẫn về trạng thái xác nhận. FlexShift cung cấp một nền tảng tập trung giúp hiển thị ca trống theo thời gian thực, cho phép nhân viên chủ động nhận ca khi cửa hàng thiếu người, đồng thời gửi và theo dõi yêu cầu đổi ca hoặc xin nghỉ theo một quy trình rõ ràng với trạng thái cụ thể. Ứng dụng hướng đến việc đơn giản hóa quy trình quản lý ca, đảm bảo minh bạch giữa nhân viên và quản lý, và tối ưu hóa trải nghiệm sử dụng cho mô hình cửa hàng nhỏ thay vì tích hợp các chức năng nhân sự phức tạp ngoài phạm vi cần thiết.
 
 ### 2.2 Mục tiêu
 - G1: Cho phép nhân viên hoàn tất đăng ký lịch làm tuần mới chỉ với 3-5 thao tác chạm trên điện thoại.
