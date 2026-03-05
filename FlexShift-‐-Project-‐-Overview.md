@@ -16,13 +16,13 @@ FlexShift Mobile được xây dựng nhằm giải quyết tình trạng quản
 - G1: Cho phép nhân viên hoàn tất đăng ký lịch làm tuần mới chỉ với 3-5 thao tác chạm trên điện thoại.
 - G2: Cung cấp giao diện lịch cá nhân hóa, giúp sinh viên quản lý cân bằng giữa việc học và việc làm ngay trên thiết bị di động.
 - G3: Hiển thị danh sách ca làm theo thời gian thực, giúp nhân viên biết chính xác ca nào còn trống, ca nào đã có người đăng ký để tránh trùng lặp.
-- G4:
+- G4: Tự động kiểm tra xung đột lịch khi nhân viên đăng ký hoặc nhận ca mới nhằm hạn chế tình trạng trùng ca hoặc vượt quá số ca cho phép.
 - G5: Xây dựng quy trình giúp sinh viên tự tìm người thay thế khi có lịch học đột xuất, giảm gánh nặng liên lạc cho chủ quản.
 - G6: Tự động gửi thông báo nhắc nhở trước giờ vào ca hoặc khi có thông báo quan trọng từ chủ quán để giảm tình trạng quên ca.
-- G7: 
+- G7: Cung cấp cơ chế gửi và theo dõi yêu cầu đổi ca hoặc xin nghỉ với trạng thái rõ ràng (Pending / Approved / Rejected) nhằm đảm bảo minh bạch trong quá trình xử lý.
 - G8: Lưu trữ lịch sử các lần đổi ca và xác nhận để giải quyết các tranh chấp hoặc hiểu lầm về lịch trình giữa các thành viên.
 - G9: Cung cấp bảng tổng kết số giờ đã làm việc trong tuần/tháng giúp sinh viên tự đối soát và quản lý thu nhập cá nhân dễ dàng.
-- G10:
+- G10: Đảm bảo mọi thay đổi về ca làm đều được ghi nhận và cập nhật trạng thái rõ ràng trong hệ thống, tránh phụ thuộc vào trao đổi ngoài ứng dụng.
 
 ---
 
