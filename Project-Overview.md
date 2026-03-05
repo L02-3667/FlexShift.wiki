@@ -33,31 +33,31 @@ FlexShift giải quyết bài toán xung đột lịch học và lịch làm c�
 ## 3) Nghiên cứu thị trường
 
 ### 3.1 Tìm 5 sản phẩm tương tự
-**1.1. When I Work**
+**3.1.1. When I Work**
 * **Nền tảng:** iOS, Android
 * **Đối tượng:** Doanh nghiệp nhỏ → vừa
 * **Chức năng chính:** Lập lịch ca, đổi ca, đăng ký ca trống, chat nội bộ, chấm công.
 * **Đánh giá:** Mạnh về quản lý tổng thể, nhưng nhiều tính năng → phức tạp với quán nhỏ.
 
-**1.2. Deputy**
+**3.1.2. Deputy**
 * **Nền tảng:** iOS, Android
 * **Đối tượng:** Doanh nghiệp vừa – lớn
 * **Chức năng chính:** Sắp lịch thông minh, đăng ký ca, phê duyệt đổi ca, quản lý nhân sự tổng thể.
 * **Đánh giá:** Rất mạnh, nhưng quá phức tạp & chi phí cao cho quán nhỏ.
 
-**1.3. Homebase**
+**3.1.3. Homebase**
 * **Nền tảng:** iOS, Android
 * **Đối tượng:** Quán cà phê, cửa hàng nhỏ
 * **Chức năng chính:** Lập lịch, nhắn tin, chấm công, payroll.
 * **Đánh giá:** Phù hợp doanh nghiệp nhỏ, nhưng giao diện nặng & nhiều module.
 
-**1.4. Sling**
+**3.1.4. Sling**
 * **Nền tảng:** iOS, Android
 * **Đối tượng:** Nhà hàng, bán lẻ
 * **Chức năng chính:** Lập lịch, đổi ca, chat, thông báo.
 * **Đánh giá:** Bị phản ánh là app phức tạp, nhiều lỗi, UX chưa tốt.
 
-**1.5. Zoomshift**
+**3.1.5. Zoomshift**
 * **Nền tảng:** iOS, Android
 * **Đối tượng:** Nhân viên theo giờ
 * **Chức năng chính:** Lập lịch, đổi ca, đăng ký ca trống, thông báo.
@@ -65,7 +65,7 @@ FlexShift giải quyết bài toán xung đột lịch học và lịch làm c�
 
 ---
 
-### 2. Bảng so sánh
+### 3.2. Bảng so sánh
 
 | Tiêu chí | When I Work | Homebase | Sling | ZoomShift | Deputy | SmartShift (Đề xuất) |
 |---|---|---|---|---|---|---|
@@ -87,21 +87,21 @@ FlexShift giải quyết bài toán xung đột lịch học và lịch làm c�
 
 ---
 
-### 3. Insights - Cơ Hội & Lỗ Hổng Thị Trường
+### 3.3. Insights - Cơ Hội & Lỗ Hổng Thị Trường
 
-**3.1. Insight 1: Thị trường đang thiếu app chuyên cho quán nhỏ, sinh viên**
+**3.3.1. Insight 1: Thị trường đang thiếu app chuyên cho quán nhỏ, sinh viên**
 * **Thực trạng:** Các ứng dụng hiện tại thiết kế cho doanh nghiệp lớn, nhồi nhét nhiều module (payroll, HR, báo cáo) gây quá tải cho quán nhỏ và không tối ưu cho mô hình sinh viên làm part-time linh hoạt.
 * **Cơ hội SmartShift:** Tập trung đúng bài toán thực tế: *“Xem ca → Đăng ký → Đổi ca → Chủ quán duyệt → Thông báo”*.
 
-**3.2. Insight 2: Quán nhỏ tại Việt Nam vẫn dùng Zalo / Excel / ghi giấy**
+**3.3.2. Insight 2: Quán nhỏ tại Việt Nam vẫn dùng Zalo / Excel / ghi giấy**
 * **Thực trạng:** Việc gửi lịch ca qua Zalo, đổi ca bằng cách chat thủ công rất dễ dẫn đến sót ca, thiếu người, nhầm lịch.
 * **Cơ hội SmartShift:** Xây dựng quy trình số hóa cực gọn nhẹ, phù hợp thói quen người Việt với UI đơn giản, Flow ngắn, ngôn ngữ thuần Việt.
 
-**3.3. Insight 3: Sinh viên cần tính linh hoạt & chủ động**
+**3.3.3. Insight 3: Sinh viên cần tính linh hoạt & chủ động**
 * **Thực trạng:** Sinh viên có lịch học thay đổi liên tục, phát sinh nhu cầu xem ca nhanh, đăng ký ca trống và đổi ca nhanh.
 * **Cơ hội SmartShift:** Giải quyết đúng pain point bằng cách cho phép ca trống hiển thị rõ ràng, 1 chạm đăng ký và quy trình đổi ca minh bạch.
 
-**3.4. Insight 4: Lỗ hổng UX trong các app hiện tại**
+**3.3.4. Insight 4: Lỗ hổng UX trong các app hiện tại**
 * **Thực trạng:** Phản hồi từ cộng đồng cho thấy các app hiện tại phức tạp, quá nhiều tính năng không cần thiết, UX nặng nên khó dùng cho nhân viên trẻ.
 * **Cơ hội SmartShift:** Định hướng UX theo tiêu chí: *"Minimal – Simple – Fast"*.
 ---
