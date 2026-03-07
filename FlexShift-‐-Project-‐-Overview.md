@@ -78,7 +78,7 @@ Hệ thống hướng đến việc hỗ trợ nhân viên quản lý lịch là
 | **Phù hợp quán siêu nhỏ (<10 nhân viên)**| Có nhưng hạn chế | Có | Có | Có | Không có | **Có** |
 | **Ngôn ngữ tiếng Việt** | Không có | Không có | Không có | Không có | Không có | **Có** |
 | **Tính năng bảng lương / HR** | Có (nặng) | Có (nặng) | Có nhưng hạn chế | Có nhưng hạn chế | Có (nặng) | **Không có (ngoài phạm vi)** |
-| **Gói miễn phí** | Có nhưng hạn chế 14 ngày trial| Có | Có | Có nhưng hạn chế 14 ngày trial| Không có | **Có (định hướng)** |
+| **Gói miễn phí** | Có (14 ngày trial)| Có | Có | Có (14 ngày trial)| Không có | **Có (định hướng)** |
 | **Giá khởi điểm** | $2.50/user/tháng | Miễn phí | Miễn phí | $15/tháng | $4.5/user/tháng | **—** |
 
 
