@@ -74,11 +74,11 @@ Hệ thống hướng đến việc hỗ trợ nhân viên quản lý lịch là
 | **Yêu cầu đổi / hủy ca** | Có | Có | Có | Có | Có | **Có** |
 | **Xác nhận ca từ quản lý** | Có | Có | Có | Có | Có | **Có** |
 | **Thông báo** | Có | Có | Có | Có | Có | **Có** |
-| **Giao diện đơn giản, dễ dùng** | Có (Trung bình) | Có | Có | Có | Có (Phức tạp) | **Có (ưu tiên)** |
-| **Phù hợp quán siêu nhỏ (<10 nhân viên)**| Có nhưng hạn chế | Có | Có | Có | Không có | **Có** |
-| **Ngôn ngữ tiếng Việt** | Không có | Không có | Không có | Không có | Không có | **Có** |
-| **Tính năng bảng lương / HR** | Có (nặng) | Có (nặng) | Có nhưng hạn chế | Có nhưng hạn chế | Có (nặng) | **Không có (ngoài phạm vi)** |
-| **Gói miễn phí** | Có (14 ngày trial)| Có | Có | Có (14 ngày trial)| Không có | **Có (định hướng)** |
+| **Giao diện đơn giản, dễ dùng** | Trung bình | Có | Có | Có | Phức tạp | **Có (ưu tiên)** |
+| **Phù hợp quán siêu nhỏ (<10 nhân viên)**| Hạn chế | Có | Có | Có | Không | **Có** |
+| **Ngôn ngữ tiếng Việt** | Không | Không | Không | Không | Không | **Có** |
+| **Tính năng bảng lương / HR** | Có (nặng) | Có (nặng) | Hạn chế | Hạn chế | Có (nặng) | **Không (ngoài phạm vi)** |
+| **Gói miễn phí** | Dùng thử 14 ngày | Có | Có | Dùng thử 14 ngày | Không | **Có (định hướng)** |
 | **Giá khởi điểm** | $2.50/user/tháng | Miễn phí | Miễn phí | $15/tháng | $4.5/user/tháng | **—** |
 
 
