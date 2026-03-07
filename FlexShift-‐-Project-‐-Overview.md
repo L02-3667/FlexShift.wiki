@@ -68,20 +68,18 @@ Hệ thống hướng đến việc hỗ trợ nhân viên quản lý lịch là
 | Tiêu chí | When I Work | Homebase | Sling | ZoomShift | Deputy | SmartShift (Đề xuất) |
 |---|---|---|---|---|---|---|
 | **Nền tảng** | iOS / Android | iOS / Android | iOS / Android | iOS / Android | iOS / Android | **iOS / Android** |
-| **Đối tượng mục tiêu** | DN vừa & lớn | SMB tổng quát | Mọi quy mô | Quán nhỏ, F&B | DN lớn | **Quán nhỏ, nhân viên sinh viên** |
+| **Đối tượng mục tiêu** | DN vừa và lớn | SMB tổng quát | Mọi quy mô | Quán nhỏ, F&B | DN lớn | **Quán nhỏ, nhân viên sinh viên** |
 | **Xem lịch ca cá nhân** | Có | Có | Có | Có | Có | **Có** |
 | **Nhân viên tự đăng ký ca trống** | Có | Có | Có | Có | Có | **Có** |
 | **Yêu cầu đổi / hủy ca** | Có | Có | Có | Có | Có | **Có** |
 | **Xác nhận ca từ quản lý** | Có | Có | Có | Có | Có | **Có** |
 | **Thông báo** | Có | Có | Có | Có | Có | **Có** |
 | **Giao diện đơn giản, dễ dùng** | Trung bình | Có | Có | Có | Phức tạp | **Có (ưu tiên)** |
-| **Phù hợp quán siêu nhỏ (<10 nhân viên)**| Hạn chế | Có | Có | Có | Không | **Có** |
+| **Phù hợp quán nhỏ**| Hạn chế | Có | Có | Có | Không | **Có** |
 | **Ngôn ngữ tiếng Việt** | Không | Không | Không | Không | Không | **Có** |
-| **Tính năng bảng lương / HR** | Có (nặng) | Có (nặng) | Hạn chế | Hạn chế | Có (nặng) | **Không (ngoài phạm vi)** |
-| **Gói miễn phí** | Dùng thử 14 ngày | Có | Có | Dùng thử 14 ngày | Không | **Có (định hướng)** |
-| **Giá khởi điểm** | $2.50/user/tháng | Miễn phí | Miễn phí | $15/tháng | $4.5/user/tháng | **—** |
-
-
+| **Tính năng bảng lương / HR** | Có | Có| Hạn chế | Hạn chế | Có | **Cân nhắc** |
+| **Gói miễn phí** | Dùng thử 14 ngày | Có | Có | Dùng thử 14 ngày | Không | **Có** |
+| **Giá khởi điểm** | $2.50/tháng | Miễn phí | Miễn phí | $15/tháng | $4.5/tháng | **—** |
 
 ---
 
