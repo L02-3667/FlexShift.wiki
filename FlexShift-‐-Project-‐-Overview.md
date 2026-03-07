@@ -1,6 +1,26 @@
 <div align="center">
-  <strong>Điều hướng:</strong> [[Trang chủ|Home]] | [[Nghiên cứu thị trường|Nghien-cuu-thi-truong]] | [[Mô hình kinh doanh|Mo-hinh-kinh-doanh]] | [[Tính năng MVP|Tinh-nang-MVP]] | [[User Flows|User-Flows]]
+  <strong>Điều hướng:</strong> [[[Trang chủ|Home]] | [[Nghiên cứu thị trường|Nghien-cuu-thi-truong]] | [[Mô hình kinh doanh|Mo-hinh-kinh-doanh]] | [[Tính năng MVP|Tinh-nang-MVP]] | [[User Flows|User-Flows]]
 </div>
+
+## Mục lục
+* [1. Tên dự án](#1-tên-dự-án)
+* [2. Mục đích & Mục tiêu](#2-mục-đích--mục-tiêu)
+  * [2.1 Mục đích](#21-mục-đích)
+  * [2.2 Mục tiêu](#22-mục-tiêu)
+* [3. Nghiên cứu thị trường](#3-nghiên-cứu-thị-trường)
+  * [3.1 Tìm 5 sản phẩm tương tự](#31-tìm-5-sản-phẩm-tương-tự)
+  * [3.2. Bảng so sánh](#32-bảng-so-sánh)
+  * [3.3. Những điểm rút ra và cơ hội cho giải pháp](#33-những-điểm-rút-ra-và-cơ-hội-cho-giải-pháp)
+* [4. Mô hình kinh doanh - Business Model Canvas](#4-mô-hình-kinh-doanh---business-model-canvas)
+* [5. Tính năng MVP](#5-tính-năng-mvp)
+  * [5.1 Danh sách các tính năng MVP](#51-danh-sách-các-tính-năng-mvp)
+  * [5.2 Ma trận Impact – Effort](#52-ma-trận-impact--effort)
+  * [5.3 Giải thích lý do chọn các tính năng MVP](#53-giải-thích-lý-do-chọn-các-tính-năng-mvp)
+* [6. User Flows](#6-user-flows)
+  * [6.1 Approve Shift Request](#61-approve-shift-request)
+  * [6.2 Register Shift](#62-register-shift)
+
+---
 # Home — Project Overview
 
 ## 1) Tên dự án
