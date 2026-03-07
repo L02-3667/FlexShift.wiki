@@ -167,7 +167,7 @@ Các tính năng được lựa chọn cho phiên bản MVP nhằm giải quyế
 * Tính năng xem ca trống và đăng ký ca cho phép nhân viên chủ động lựa chọn ca làm phù hợp mà không cần trao đổi qua tin nhắn như cách quản lý truyền thống. 
 * Bên cạnh đó, chức năng chủ quán xác nhận ca đảm bảo việc phân công ca làm được kiểm soát và tránh tình trạng thiếu hoặc dư nhân sự. 
 * Các tính năng như đổi ca, thông báo thay đổi ca hoặc chat nội bộ được xem là các tính năng mở rộng và sẽ được phát triển trong các phiên bản sau do yêu cầu kỹ thuật phức tạp hơn.
-## 6) User Flows (2 luồng chính)
+## 6) User Flows
 **User Interaction Flow – Approve Shift Request**
 
 Quy trình này mô tả cách chủ quán phê duyệt yêu cầu đăng ký ca làm từ nhân viên.
