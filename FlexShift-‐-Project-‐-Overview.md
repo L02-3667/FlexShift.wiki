@@ -74,7 +74,7 @@ Hệ thống hướng đến việc hỗ trợ nhân viên quản lý lịch là
 | **Yêu cầu đổi / hủy ca** | Có | Có | Có | Có | Có | **Có** |
 | **Xác nhận ca từ quản lý** | Có | Có | Có | Có | Có | **Có** |
 | **Thông báo** | Có | Có | Có | Có | Có | **Có** |
-| **Giao diện đơn giản, dễ dùng** | Trung bình | Có | Có | Có | Phức tạp | **Có (ưu tiên)** |
+| **Giao diện đơn giản, dễ dùng** | Trung bình | Có | Có | Có | Trung bình | **Có** |
 | **Phù hợp quán nhỏ**| Hạn chế | Có | Có | Có | Không | **Có** |
 | **Ngôn ngữ tiếng Việt** | Không | Không | Không | Không | Không | **Có** |
 | **Tính năng bảng lương / HR** | Có | Có| Hạn chế | Hạn chế | Có | **Cân nhắc** |
