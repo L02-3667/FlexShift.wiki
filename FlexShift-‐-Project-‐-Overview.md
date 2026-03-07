@@ -31,31 +31,31 @@ Hệ thống hướng đến việc hỗ trợ nhân viên quản lý lịch là
 ## 3) Nghiên cứu thị trường
 
 ### 3.1 Tìm 5 sản phẩm tương tự
-####3.1.1. When I Work
+#### 3.1.1. When I Work
 * **Nền tảng:** iOS, Android
 * **Đối tượng:** Doanh nghiệp nhỏ → vừa
 * **Chức năng chính:** Lập lịch ca, đổi ca, đăng ký ca trống, chat nội bộ, chấm công.
 * **Đánh giá:** Mạnh về quản lý tổng thể, nhưng nhiều tính năng → phức tạp với quán nhỏ.
 
-####3.1.2. Deputy
+#### 3.1.2. Deputy
 * **Nền tảng:** iOS, Android
 * **Đối tượng:** Doanh nghiệp vừa – lớn
 * **Chức năng chính:** Sắp lịch thông minh, đăng ký ca, phê duyệt đổi ca, quản lý nhân sự tổng thể.
 * **Đánh giá:** Rất mạnh, nhưng quá phức tạp & chi phí cao cho quán nhỏ.
 
-####3.1.3. Homebase
+#### 3.1.3. Homebase
 * **Nền tảng:** iOS, Android
 * **Đối tượng:** Quán cà phê, cửa hàng nhỏ
 * **Chức năng chính:** Lập lịch, nhắn tin, chấm công, payroll.
 * **Đánh giá:** Phù hợp doanh nghiệp nhỏ, nhưng giao diện nặng & nhiều module.
 
-####3.1.4. Sling
+#### 3.1.4. Sling
 * **Nền tảng:** iOS, Android
 * **Đối tượng:** Nhà hàng, bán lẻ
 * **Chức năng chính:** Lập lịch, đổi ca, chat, thông báo.
 * **Đánh giá:** Bị phản ánh là app phức tạp, nhiều lỗi, UX chưa tốt.
 
-####3.1.5. Zoomshift
+#### 3.1.5. Zoomshift
 * **Nền tảng:** iOS, Android
 * **Đối tượng:** Nhân viên theo giờ
 * **Chức năng chính:** Lập lịch, đổi ca, đăng ký ca trống, thông báo.
