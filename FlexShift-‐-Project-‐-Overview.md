@@ -3,26 +3,29 @@
 ## 1) Tên dự án
 - **Tên dự án:** FlexShift 
 - **Khẩu hiệu / Slogan:** Nhận ca nhanh - Duyệt ca rõ - Không còn trôi lịch
-- **Dòng mô tả (1 dòng):** Ứng dụng hỗ trợ đăng ký và trao đổi ca làm dành cho sinh viên làm thêm
+- **Dòng mô tả:** Ứng dụng hỗ trợ đăng ký và trao đổi ca làm dành cho sinh viên làm thêm
 
 ---
 
 ## 2) Mục đích & Mục tiêu
 
 ### 2.1 Mục đích
-FlexShift Mobile được xây dựng nhằm giải quyết tình trạng quản lý và điều phối ca làm còn rời rạc tại các cửa hàng nhỏ có nhiều nhân viên part-time. Trong thực tế, việc đăng ký ca trống, xin nghỉ hoặc đổi ca thường được thực hiện qua các nhóm chat, khiến thông tin dễ bị trôi, thiếu minh bạch và phát sinh nhầm lẫn về trạng thái xác nhận. FlexShift cung cấp một nền tảng tập trung giúp hiển thị ca trống theo thời gian thực, cho phép nhân viên chủ động nhận ca khi cửa hàng thiếu người, đồng thời gửi và theo dõi yêu cầu đổi ca hoặc xin nghỉ theo một quy trình rõ ràng với trạng thái cụ thể. Ứng dụng hướng đến việc đơn giản hóa quy trình quản lý ca, đảm bảo minh bạch giữa nhân viên và quản lý, và tối ưu hóa trải nghiệm sử dụng cho mô hình cửa hàng nhỏ thay vì tích hợp các chức năng nhân sự phức tạp ngoài phạm vi cần thiết.
+FlexShift được xây dựng nhằm giải quyết tình trạng quản lý và điều phối ca làm còn rời rạc tại các cửa hàng nhỏ có nhiều nhân viên part-time. Trong thực tế, việc đăng ký ca trống, xin nghỉ hoặc đổi ca thường được thực hiện qua các nhóm chat, khiến thông tin dễ bị trôi, thiếu minh bạch và phát sinh nhầm lẫn về trạng thái xác nhận. FlexShift cung cấp một nền tảng tập trung giúp hiển thị ca trống theo thời gian thực, cho phép nhân viên chủ động nhận ca khi cửa hàng thiếu người, đồng thời gửi và theo dõi yêu cầu đổi ca hoặc xin nghỉ theo một quy trình rõ ràng với trạng thái cụ thể. Ứng dụng hướng đến việc đơn giản hóa quy trình quản lý ca, đảm bảo minh bạch giữa nhân viên và quản lý, và tối ưu hóa trải nghiệm sử dụng cho mô hình cửa hàng nhỏ thay vì tích hợp các chức năng nhân sự phức tạp ngoài phạm vi cần thiết.
 
-### 2.2 Mục tiêu
-- G1: Cho phép nhân viên hoàn tất đăng ký lịch làm tuần mới chỉ với 3-5 thao tác chạm trên điện thoại.
-- G2: Cung cấp giao diện lịch cá nhân hóa, giúp sinh viên quản lý cân bằng giữa việc học và việc làm ngay trên thiết bị di động.
-- G3: Hiển thị danh sách ca làm theo thời gian thực, giúp nhân viên biết chính xác ca nào còn trống, ca nào đã có người đăng ký để tránh trùng lặp.
-- G4: Tự động kiểm tra xung đột lịch khi nhân viên đăng ký hoặc nhận ca mới nhằm hạn chế tình trạng trùng ca hoặc vượt quá số ca cho phép.
-- G5: Xây dựng quy trình giúp sinh viên tự tìm người thay thế khi có lịch học đột xuất, giảm gánh nặng liên lạc cho chủ quản.
-- G6: Tự động gửi thông báo nhắc nhở trước giờ vào ca hoặc khi có thông báo quan trọng từ chủ quán để giảm tình trạng quên ca.
-- G7: Cung cấp cơ chế gửi và theo dõi yêu cầu đổi ca hoặc xin nghỉ với trạng thái rõ ràng (Pending / Approved / Rejected) nhằm đảm bảo minh bạch trong quá trình xử lý.
-- G8: Lưu trữ lịch sử các lần đổi ca và xác nhận để giải quyết các tranh chấp hoặc hiểu lầm về lịch trình giữa các thành viên.
-- G9: Cung cấp bảng tổng kết số giờ đã làm việc trong tuần/tháng giúp sinh viên tự đối soát và quản lý thu nhập cá nhân dễ dàng.
-- G10: Đảm bảo mọi thay đổi về ca làm đều được ghi nhận và cập nhật trạng thái rõ ràng trong hệ thống, tránh phụ thuộc vào trao đổi ngoài ứng dụng.
+## 2.2 Mục tiêu
+
+Hệ thống hướng đến việc hỗ trợ nhân viên quản lý lịch làm việc một cách thuận tiện, rõ ràng và nhất quán ngay trên thiết bị di động.
+
+- Giúp nhân viên đăng ký lịch làm cho tuần mới nhanh chóng với số thao tác tối thiểu.
+- Cung cấp giao diện lịch cá nhân để người dùng dễ theo dõi, sắp xếp và cân bằng giữa việc học, việc riêng và công việc.
+- Hiển thị danh sách ca làm được cập nhật theo thời gian thực, giúp người dùng nhận biết chính xác ca còn trống và ca đã có người đăng ký.
+- Hỗ trợ kiểm tra xung đột lịch khi đăng ký hoặc nhận thêm ca, từ đó hạn chế tình trạng trùng ca hoặc vượt quá giới hạn ca làm.
+- Cho phép người dùng chủ động tìm người thay ca khi có việc đột xuất, giảm bớt việc trao đổi thủ công ngoài ứng dụng.
+- Gửi thông báo nhắc trước giờ vào ca và các thông báo quan trọng để người dùng không bỏ sót thông tin cần thiết.
+- Cung cấp cơ chế gửi và theo dõi yêu cầu đổi ca hoặc xin nghỉ với trạng thái rõ ràng, minh bạch.
+- Lưu trữ lịch sử đổi ca và xác nhận liên quan để thuận tiện cho việc tra cứu khi cần.
+- Ghi nhận và cập nhật mọi thay đổi về ca làm trực tiếp trên hệ thống, giúp thông tin luôn thống nhất và dễ theo dõi.
+
 
 ---
 
