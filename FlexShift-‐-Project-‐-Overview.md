@@ -1,3 +1,6 @@
+<div align="center">
+  <strong>Điều hướng:</strong> [[Trang chủ|Home]] | [[Nghiên cứu thị trường|Nghien-cuu-thi-truong]] | [[Mô hình kinh doanh|Mo-hinh-kinh-doanh]] | [[Tính năng MVP|Tinh-nang-MVP]] | [[User Flows|User-Flows]]
+</div>
 # Home — Project Overview
 
 ## 1) Tên dự án
