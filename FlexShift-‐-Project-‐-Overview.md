@@ -67,10 +67,10 @@ FlexShift Mobile được xây dựng nhằm giải quyết tình trạng quản
 |---|---|---|---|---|---|---|
 | **Nền tảng** | iOS / Android | iOS / Android | iOS / Android | iOS / Android | iOS / Android | **iOS / Android** |
 | **Đối tượng mục tiêu** | DN vừa & lớn | SMB tổng quát | Mọi quy mô | Quán nhỏ, F&B | DN lớn | **Quán nhỏ, nhân viên sinh viên** |
-| **Xem lịch ca cá nhân** | ✅ | ✅ | ✅ | ✅ | ✅ | **✅** |
-| **Nhân viên tự đăng ký ca trống** | ✅ | ✅ | ✅ | ✅ | ✅ | **✅** |
-| **Yêu cầu đổi / hủy ca** | ✅ | ✅ | ✅ | ✅ | ✅ | **✅** |
-| **Xác nhận ca từ quản lý** | ✅ | ✅ | ✅ | ✅ | ✅ | **✅** |
+| **Xem lịch ca cá nhân** | ✓ | ✓ | ✓ | ✓ | ✓ | **✓** |
+| **Nhân viên tự đăng ký ca trống** | ✓ | ✓ | ✓ | ✓ | ✓ | **✓** |
+| **Yêu cầu đổi / hủy ca** | ✓ | ✓ | ✓ | ✓ | ✓ | **✓** |
+| **Xác nhận ca từ quản lý** | ✓ | ✓ | ✅ | ✅ | ✅ | **✅** |
 | **Thông báo** | ✅ | ✅ | ✅ | ✅ | ✅ | **✅** |
 | **Giao diện đơn giản, dễ dùng** | ⚠️ Trung bình | ✅ | ✅ | ✅ | ⚠️ Phức tạp | **✅ (ưu tiên)** |
 | **Phù hợp quán siêu nhỏ (<10 nhân viên)**| ⚠️ | ✅ | ✅ | ✅ | ❌ | **✅** |
