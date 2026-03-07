@@ -65,9 +65,9 @@ Hệ thống hướng đến việc hỗ trợ nhân viên quản lý lịch là
 
 ### 3.2. Bảng so sánh
 
-| Tiêu chí | When I Work | Homebase | Sling | ZoomShift | Deputy | SmartShift (Đề xuất) |
+| Tiêu chí | When I Work | Homebase | Sling | ZoomShift | Deputy | FlexShift |
 |---|---|---|---|---|---|---|
-| **Nền tảng** | iOS / Android | iOS / Android | iOS / Android | iOS / Android | iOS / Android | **iOS / Android** |
+| **Nền tảng** | iOS / Android | iOS / Android | iOS / Android | iOS / Android | iOS / Android | **Android** |
 | **Đối tượng mục tiêu** | DN vừa và lớn | SMB tổng quát | Mọi quy mô | Quán nhỏ, F&B | DN lớn | **Quán nhỏ, nhân viên sinh viên** |
 | **Xem lịch ca cá nhân** | Có | Có | Có | Có | Có | **Có** |
 | **Nhân viên tự đăng ký ca trống** | Có | Có | Có | Có | Có | **Có** |
