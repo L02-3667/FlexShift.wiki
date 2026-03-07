@@ -122,51 +122,51 @@ Tóm lại, thị trường hiện vẫn thiếu một ứng dụng quản lý c
 - và mang lại trải nghiệm sử dụng thuận tiện ngay trên điện thoại.
 ---
 
-## 4) Mô hình kinh doanh (Business Model Canvas)
+## 4) Mô hình kinh doanh - Business Model Canvas
 
 ![Business Model](https://github.com/L02-3667/FlexShift/blob/main/wiki_images/Screenshot%202026-03-04%20204952.png)
 ---
 
 ## 5) Tính năng MVP
+
 ### 5.1 Danh sách các tính năng MVP
-Dựa trên mục tiêu của ứng dụng SmartShift là hỗ trợ nhân viên part-time đăng ký và quản lý ca làm linh hoạt tại các quán nhỏ, các tính năng cốt lõi được xác định cho phiên bản MVP bao gồm:
-* Đăng ký / Đăng nhập tài khoản
-* Xem lịch ca cá nhân
-* Xem danh sách ca trống
-* Đăng ký ca làm
-* Chủ quán xác nhận yêu cầu đăng ký ca
-* Xem lịch ca theo ngày (dành cho chủ quán)
+Danh sách tính năng bao gồm:
+* **Tài khoản & Phân quyền:** Đăng nhập và phân quyền (Quản lý / Nhân viên).
+* **Dashboard cá nhân (Nhân viên):** Xem lịch ca sắp tới và trạng thái các yêu cầu.
+* **Quản lý ca trống:** 
+    * Quản lý: Tạo ca trống khi thiếu người.
+    * Nhân viên: Xem danh sách ca trống và đăng ký nhận ca có kiểm tra trùng lịch.
+* **Quy trình Đổi ca / Xin nghỉ:** Nhân viên gửi yêu cầu đổi ca hoặc xin nghỉ với luồng trạng thái rõ ràng.
+* **Kiểm duyệt & Lịch làm việc của Quản lý:** Duyệt/từ chối các yêu cầu và xem tổng quan lịch ca đã xác nhận của toàn cửa hàng.
 
 ---
 
 ### 5.2 Ma trận Impact – Effort
 Để xác định mức độ ưu tiên phát triển, các tính năng được đánh giá dựa trên:
-* **Impact:** mức độ giải quyết vấn đề quản lý ca làm
-* **Effort:** độ phức tạp khi phát triển
+* **Impact:** Mức độ giải quyết vấn đề quản lý ca làm và giao tiếp nội bộ.
+* **Effort:** Độ phức tạp khi phát triển hệ thống.
 
-| Tính năng | Impact | Effort | Mức ưu tiên |
+| Tính năng | Impact | Effort | Mức phân bổ |
 |---|---|---|---|
-| Đăng ký / Đăng nhập | Cao | Thấp | MVP |
-| Xem lịch ca cá nhân | Cao | Thấp | MVP |
-| Xem ca trống | Cao | Thấp | MVP |
-| Đăng ký ca làm | Cao | Thấp | MVP |
-| Chủ quán xác nhận ca | Cao | Trung bình | MVP |
-| Xem lịch ca theo ngày | Trung bình | Thấp | MVP |
-| Đổi ca | Trung bình | Cao | Phiên bản sau |
-| Thông báo thay đổi ca | Trung bình | Cao | Phiên bản sau |
-| Chat nội bộ | Thấp | Cao | Phiên bản sau |
+| Đăng nhập & Phân quyền | Cao | Thấp | MVP |
+| Dashboard xem ca cá nhân & Trạng thái | Cao | Thấp | MVP |
+| Tạo ca trống dành cho Quản lý | Cao | Thấp | MVP |
+| Đăng ký / Nhận ca trống có kiểm tra trùng lịch | Cao | Trung bình | MVP |
+| Gửi yêu cầu đổi ca / xin nghỉ | Cao | Trung bình | MVP |
+| Quản lý duyệt yêu cầu & Xem lịch tổng | Cao | Trung bình | MVP |
+| Chấm công bằng QR / GPS | Trung bình | Cao | Phiên bản mở rộng |
+| Thống kê tháng & Báo cáo cuối ca | Trung bình | Cao | Phiên bản mở rộng |
+| Chat nội bộ | Thấp | Cao | Phiên bản mở rộng |
 
 ---
 
 ### 5.3 Giải thích lý do chọn các tính năng MVP
 
-Các tính năng được lựa chọn cho phiên bản MVP nhằm giải quyết trực tiếp vấn đề chính của hệ thống là quản lý và đăng ký ca làm cho nhân viên part-time.
+Các tính năng được lựa chọn cho phiên bản MVP nhằm giải quyết trực tiếp hai nỗi đau lớn nhất của các cửa hàng thuê nhiều nhân viên bán thời gian: thiếu hụt nhân sự đột xuất và sự rườm rà trong việc sắp xếp lại lịch.
 
-* Trước hết, chức năng đăng ký / đăng nhập giúp hệ thống xác định người dùng và phân quyền giữa nhân viên và chủ quán. 
-* Chức năng xem lịch ca cá nhân giúp nhân viên theo dõi lịch làm việc của mình và tránh trùng lịch học. 
-* Tính năng xem ca trống và đăng ký ca cho phép nhân viên chủ động lựa chọn ca làm phù hợp mà không cần trao đổi qua tin nhắn như cách quản lý truyền thống. 
-* Bên cạnh đó, chức năng chủ quán xác nhận ca đảm bảo việc phân công ca làm được kiểm soát và tránh tình trạng thiếu hoặc dư nhân sự. 
-* Các tính năng như đổi ca, thông báo thay đổi ca hoặc chat nội bộ được xem là các tính năng mở rộng và sẽ được phát triển trong các phiên bản sau do yêu cầu kỹ thuật phức tạp hơn.
+* **Dashboard cá nhân và quy trình yêu cầu rõ ràng:** Thay vì nhắn tin rời rạc qua Zalo/Messenger khiến quản lý dễ bỏ sót và xếp trùng lịch, hệ thống gom mọi yêu cầu (đổi ca, xin nghỉ, nhận ca) vào một luồng duy nhất. Các trạng thái phê duyệt giúp cả nhân viên và quản lý theo dõi tiến độ một cách minh bạch.
+* **Xử lý ca trống nhanh chóng:** Tính năng quản lý tạo ca trống và nhân viên chủ động chọn ca kèm cơ chế tự động chặn nếu trùng lịch cá nhân/ca khác giúp cửa hàng lấp đầy vị trí trống một cách nhanh nhất khi có người xin nghỉ đột xuất.
+* **Lược bỏ để tối ưu nguồn lực:** Các tính năng mang tính chất giám sát và phân tích sâu như chấm công bằng tọa độ GPS/mã QR, xuất báo cáo cuối ca hay thống kê giờ làm hàng tháng đòi hỏi thời gian phát triển dài và thiết lập phức tạp. Những tính năng này được xếp vào phạm vi mở rộng để đảm bảo đội ngũ phát triển có thể ra mắt phiên bản MVP giải quyết trọn vẹn bài toán xếp lịch cốt lõi trước.
 ## 6) User Flows
 **User Interaction Flow – Approve Shift Request**
 
