@@ -1,36 +1,13 @@
-<div align="center">
-  <strong>Điều hướng:</strong> [[[Trang chủ|Home]] | [[Nghiên cứu thị trường|Nghien-cuu-thi-truong]] | [[Mô hình kinh doanh|Mo-hinh-kinh-doanh]] | [[Tính năng MVP|Tinh-nang-MVP]] | [[User Flows|User-Flows]]
-</div>
-
-## Mục lục
-* [1. Tên dự án](#1-tên-dự-án)
-* [2. Mục đích & Mục tiêu](#2-mục-đích--mục-tiêu)
-  * [2.1 Mục đích](#21-mục-đích)
-  * [2.2 Mục tiêu](#22-mục-tiêu)
-* [3. Nghiên cứu thị trường](#3-nghiên-cứu-thị-trường)
-  * [3.1 Tìm 5 sản phẩm tương tự](#31-tìm-5-sản-phẩm-tương-tự)
-  * [3.2. Bảng so sánh](#32-bảng-so-sánh)
-  * [3.3. Những điểm rút ra và cơ hội cho giải pháp](#33-những-điểm-rút-ra-và-cơ-hội-cho-giải-pháp)
-* [4. Mô hình kinh doanh - Business Model Canvas](#4-mô-hình-kinh-doanh---business-model-canvas)
-* [5. Tính năng MVP](#5-tính-năng-mvp)
-  * [5.1 Danh sách các tính năng MVP](#51-danh-sách-các-tính-năng-mvp)
-  * [5.2 Ma trận Impact – Effort](#52-ma-trận-impact--effort)
-  * [5.3 Giải thích lý do chọn các tính năng MVP](#53-giải-thích-lý-do-chọn-các-tính-năng-mvp)
-* [6. User Flows](#6-user-flows)
-  * [6.1 Approve Shift Request](#61-approve-shift-request)
-  * [6.2 Register Shift](#62-register-shift)
-
----
+[1. Tổng quan](#1-tổng-quan) | [2. Mục tiêu](#2-mục-tiêu) | [3. Nghiên cứu thị trường](#3-nghiên-cứu-thị-trường) | [4. Mô hình kinh doanh](#4-mô-hình-kinh-doanh) | [5. Tính năng MVP](#5-tính-năng-mvp) | [6. Quy trình người dùng](#6-user-flows)
 # Home — Project Overview
 
-## 1) Tên dự án
+## 1) Tên dự án 
 - **Tên dự án:** FlexShift 
 - **Khẩu hiệu / Slogan:** Nhận ca nhanh - Duyệt ca rõ - Không còn trôi lịch
 - **Dòng mô tả:** Ứng dụng hỗ trợ đăng ký và trao đổi ca làm dành cho người làm thêm part-time
 ---
 
-## 2) Mục đích & Mục tiêu
-
+## 2) Mục đích & Mục tiêu 
 ### 2.1 Mục đích
 FlexShift được xây dựng nhằm giải quyết tình trạng quản lý và điều phối ca làm còn rời rạc tại các cửa hàng nhỏ có nhiều nhân viên part-time. Trong thực tế, việc đăng ký ca trống, xin nghỉ hoặc đổi ca thường được thực hiện qua các nhóm chat, khiến thông tin dễ bị trôi, thiếu minh bạch và phát sinh nhầm lẫn về trạng thái xác nhận. FlexShift cung cấp một nền tảng tập trung giúp hiển thị ca trống theo thời gian thực, cho phép nhân viên chủ động nhận ca khi cửa hàng thiếu người, đồng thời gửi và theo dõi yêu cầu đổi ca hoặc xin nghỉ theo một quy trình rõ ràng với trạng thái cụ thể. Ứng dụng hướng đến việc đơn giản hóa quy trình quản lý ca, đảm bảo minh bạch giữa nhân viên và quản lý, và tối ưu hóa trải nghiệm sử dụng cho mô hình cửa hàng nhỏ thay vì tích hợp các chức năng nhân sự phức tạp ngoài phạm vi cần thiết.
 
