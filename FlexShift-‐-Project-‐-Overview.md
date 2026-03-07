@@ -85,23 +85,43 @@ Hệ thống hướng đến việc hỗ trợ nhân viên quản lý lịch là
 
 ---
 
-### 3.3. Insights - Cơ Hội & Lỗ Hổng Thị Trường
+### 3.3. Những điểm rút ra và cơ hội cho giải pháp
 
-**3.3.1. Insight 1: Thị trường đang thiếu app chuyên cho quán nhỏ, sinh viên**
-* **Thực trạng:** Các ứng dụng hiện tại thiết kế cho doanh nghiệp lớn, nhồi nhét nhiều module (payroll, HR, báo cáo) gây quá tải cho quán nhỏ và không tối ưu cho mô hình sinh viên làm part-time linh hoạt.
-* **Cơ hội SmartShift:** Tập trung đúng bài toán thực tế: *“Xem ca → Đăng ký → Đổi ca → Chủ quán duyệt → Thông báo”*.
+Sau khi xem các sản phẩm tương tự trên thị trường, nhóm nhận thấy nhiều ứng dụng hiện nay vẫn chưa thật sự phù hợp với cách làm việc hằng ngày của các cửa hàng nhỏ và nhân viên làm thêm theo ca. Đây chính là khoảng trống mà FlexShift có thể giải quyết.
 
-**3.3.2. Insight 2: Quán nhỏ tại Việt Nam vẫn dùng Zalo / Excel / ghi giấy**
-* **Thực trạng:** Việc gửi lịch ca qua Zalo, đổi ca bằng cách chat thủ công rất dễ dẫn đến sót ca, thiếu người, nhầm lịch.
-* **Cơ hội SmartShift:** Xây dựng quy trình số hóa cực gọn nhẹ, phù hợp thói quen người Việt với UI đơn giản, Flow ngắn, ngôn ngữ thuần Việt.
+#### 3.3.1. Nhiều ứng dụng hiện tại quá phức tạp đối với cửa hàng nhỏ
+Phần lớn các ứng dụng quản lý ca làm trên thị trường được xây dựng cho doanh nghiệp vừa hoặc lớn. Vì vậy, chúng thường có rất nhiều chức năng đi kèm như tính lương, quản lý nhân sự, báo cáo, hoặc trao đổi nội bộ. Những chức năng này có thể hữu ích với công ty lớn, nhưng lại khiến cửa hàng nhỏ khó sử dụng vì giao diện nặng và thao tác rườm rà.
 
-**3.3.3. Insight 3: Sinh viên cần tính linh hoạt & chủ động**
-* **Thực trạng:** Sinh viên có lịch học thay đổi liên tục, phát sinh nhu cầu xem ca nhanh, đăng ký ca trống và đổi ca nhanh.
-* **Cơ hội SmartShift:** Giải quyết đúng pain point bằng cách cho phép ca trống hiển thị rõ ràng, 1 chạm đăng ký và quy trình đổi ca minh bạch.
+**Cơ hội cho FlexShift:**  
+FlexShift chỉ tập trung vào những việc thật sự cần thiết như xem ca, đăng ký ca trống, gửi yêu cầu đổi ca hoặc xin nghỉ, chờ duyệt và nhận thông báo. Nhờ đó, người dùng có thể hoàn thành công việc nhanh hơn và dễ sử dụng hơn.
 
-**3.3.4. Insight 4: Lỗ hổng UX trong các app hiện tại**
-* **Thực trạng:** Phản hồi từ cộng đồng cho thấy các app hiện tại phức tạp, quá nhiều tính năng không cần thiết, UX nặng nên khó dùng cho nhân viên trẻ.
-* **Cơ hội SmartShift:** Định hướng UX theo tiêu chí: *"Minimal – Simple – Fast"*.
+#### 3.3.2. Nhiều cửa hàng nhỏ vẫn đang quản lý lịch làm theo cách thủ công
+Hiện nay, nhiều quán cà phê, cửa hàng tiện lợi hoặc cửa hàng nhỏ vẫn chia sẻ lịch làm qua nhóm chat, bảng tính hoặc ghi chép tay. Cách làm này dễ dẫn đến tình trạng thông tin bị trôi, bỏ sót tin nhắn, nhầm lịch hoặc không rõ ai đã xác nhận.
+
+**Cơ hội cho FlexShift:**  
+FlexShift đưa toàn bộ thông tin liên quan đến ca làm về một nơi duy nhất. Người dùng không cần tìm lại tin nhắn cũ mà chỉ cần mở ứng dụng để xem ca trống, yêu cầu đổi ca, trạng thái duyệt và các cập nhật mới nhất.
+
+#### 3.3.3. Nhân viên là sinh viên cần sự linh hoạt
+Đối với sinh viên làm thêm, lịch học, lịch thi và việc cá nhân có thể thay đổi thường xuyên. Vì vậy, các bạn cần một công cụ giúp mình xem ca nhanh, đăng ký ca phù hợp với thời gian rảnh và xử lý việc đổi ca khi có việc đột xuất.
+
+**Cơ hội cho FlexShift:**  
+FlexShift được thiết kế để hỗ trợ sự linh hoạt này. Người dùng có thể nhanh chóng xem ca còn trống, đăng ký ca phù hợp và gửi yêu cầu đổi ca hoặc xin nghỉ khi cần.
+
+#### 3.3.4. Nhiều ứng dụng hiện nay chưa thân thiện với người dùng hằng ngày
+Một số ứng dụng hiện tại có nhiều chức năng, nhưng lại gây cảm giác khó hiểu, rối mắt hoặc mất nhiều bước để hoàn thành một việc đơn giản. Điều này không phù hợp với người dùng trẻ, đặc biệt là những người chỉ muốn thao tác nhanh trên điện thoại.
+
+**Cơ hội cho FlexShift:**  
+FlexShift hướng đến trải nghiệm rõ ràng, dễ hiểu và nhanh gọn. Ứng dụng được thiết kế để người dùng có thể biết ngay mình cần làm gì mà không phải mất thời gian làm quen với quá nhiều màn hình hoặc chức năng không cần thiết.
+
+#### 3.3.5. Tóm tắt khoảng trống mà FlexShift hướng đến
+Tóm lại, thị trường hiện vẫn thiếu một ứng dụng quản lý ca làm đơn giản, dễ dùng và thật sự phù hợp với cửa hàng nhỏ có nhiều nhân viên làm thêm, đặc biệt là sinh viên. Nhiều sản phẩm hiện có hoặc quá phức tạp, hoặc quá rộng, hoặc chưa phù hợp với nhu cầu sử dụng thực tế của nhóm người dùng này.
+
+**FlexShift được xây dựng để giải quyết khoảng trống đó bằng cách:**
+- đơn giản hóa việc quản lý và đăng ký ca làm,
+- làm rõ quy trình đổi ca, xin nghỉ và chờ duyệt,
+- giúp người dùng dễ dàng nhìn thấy các ca còn trống,
+- hỗ trợ tốt hơn cho lịch trình linh hoạt của sinh viên,
+- và mang lại trải nghiệm sử dụng thuận tiện ngay trên điện thoại.
 ---
 
 ## 4) Mô hình kinh doanh (Business Model Canvas)
