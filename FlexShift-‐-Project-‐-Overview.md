@@ -3,8 +3,7 @@
 ## 1) Tên dự án
 - **Tên dự án:** FlexShift 
 - **Khẩu hiệu / Slogan:** Nhận ca nhanh - Duyệt ca rõ - Không còn trôi lịch
-- **Dòng mô tả:** Ứng dụng hỗ trợ đăng ký và trao đổi ca làm dành cho sinh viên làm thêm
-
+- **Dòng mô tả:** Ứng dụng hỗ trợ đăng ký và trao đổi ca làm dành cho người làm thêm part-time
 ---
 
 ## 2) Mục đích & Mục tiêu
