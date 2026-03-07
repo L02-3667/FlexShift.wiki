@@ -1,8 +1,7 @@
+<div align="center">
 
-
-
-**Điều hướng:** [1. Tổng quan](#1-tổng-quan) | [2. Mục tiêu](#2-mục-tiêu) | [3. Nghiên cứu thị trường](#3-nghiên-cứu-thị-trường) | [4. Mô hình kinh doanh](#4-mô-hình-kinh-doanh) | [5. Tính năng MVP](#5-tính-năng-mvp) | [6. Quy trình người dùng](#6-quy-trình-người-dùng)
-
+**Điều hướng:** [1. Tên dự án](#1-tên-dự-án) | [2. Mục đích & Mục tiêu](#2-mục-đích--mục-tiêu) | [3. Nghiên cứu thị trường](#3-nghiên-cứu-thị-trường) | [4. Mô hình kinh doanh - Business Model Canvas](#4-mô-hình-kinh-doanh---business-model-canvas) | [5. Tính năng MVP](#5-tính-năng-mvp) | [6. User Flows](#6-user-flows)
+</div>
 
 
 
@@ -129,7 +128,7 @@ Tóm lại, thị trường hiện vẫn thiếu một ứng dụng quản lý c
 - và mang lại trải nghiệm sử dụng thuận tiện ngay trên điện thoại.
 ---
 
-## 4) Mô hình kinh doanh
+## 4) Mô hình kinh doanh - Business Model Canvas
 
 ![Business Model](https://github.com/L02-3667/FlexShift/blob/main/wiki_images/Screenshot%202026-03-04%20204952.png)
 ---
@@ -218,6 +217,6 @@ K --> L
 
 <div align="center">
 
-**Điều hướng:** [1. Tổng quan](#1-tổng-quan) | [2. Mục tiêu](#2-mục-tiêu) | [3. Nghiên cứu thị trường](#3-nghiên-cứu-thị-trường) | [4. Mô hình kinh doanh](#4-mô-hình-kinh-doanh) | [5. Tính năng MVP](#5-tính-năng-mvp) | [6. Quy trình người dùng](#6-quy-trình-người-dùng)
+**Điều hướng:** [1. Tên dự án](#1-tên-dự-án) | [2. Mục đích & Mục tiêu](#2-mục-đích--mục-tiêu) | [3. Nghiên cứu thị trường](#3-nghiên-cứu-thị-trường) | [4. Mô hình kinh doanh - Business Model Canvas](#4-mô-hình-kinh-doanh---business-model-canvas) | [5. Tính năng MVP](#5-tính-năng-mvp) | [6. User Flows](#6-user-flows)
 
 </div>
