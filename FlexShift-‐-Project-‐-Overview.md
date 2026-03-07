@@ -69,19 +69,19 @@ Hệ thống hướng đến việc hỗ trợ nhân viên quản lý lịch là
 |---|---|---|---|---|---|---|
 | **Nền tảng** | iOS / Android | iOS / Android | iOS / Android | iOS / Android | iOS / Android | **iOS / Android** |
 | **Đối tượng mục tiêu** | DN vừa & lớn | SMB tổng quát | Mọi quy mô | Quán nhỏ, F&B | DN lớn | **Quán nhỏ, nhân viên sinh viên** |
-| **Xem lịch ca cá nhân** | ✓ | ✓ | ✓ | ✓ | ✓ | **✓** |
-| **Nhân viên tự đăng ký ca trống** | ✓ | ✓ | ✓ | ✓ | ✓ | **✓** |
-| **Yêu cầu đổi / hủy ca** | ✓ | ✓ | ✓ | ✓ | ✓ | **✓** |
-| **Xác nhận ca từ quản lý** | ✓ | ✓ | ✅ | ✅ | ✅ | **✅** |
-| **Thông báo** | ✅ | ✅ | ✅ | ✅ | ✅ | **✅** |
-| **Giao diện đơn giản, dễ dùng** | ⚠️ Trung bình | ✅ | ✅ | ✅ | ⚠️ Phức tạp | **✅ (ưu tiên)** |
-| **Phù hợp quán siêu nhỏ (<10 nhân viên)**| ⚠️ | ✅ | ✅ | ✅ | ❌ | **✅** |
-| **Ngôn ngữ tiếng Việt** | ❌ | ❌ | ❌ | ❌ | ❌ | **✅** |
-| **Tính năng bảng lương / HR** | ✅ (nặng) | ✅ (nặng) | ⚠️ | ⚠️ | ✅ (nặng) | **❌ (ngoài phạm vi)** |
-| **Gói miễn phí** | ⚠️ 14 ngày trial| ✅ | ✅ | ⚠️ 14 ngày trial| ❌ | **✅ (định hướng)** |
+| **Xem lịch ca cá nhân** | Có | Có | Có | Có | Có | **Có** |
+| **Nhân viên tự đăng ký ca trống** | Có | Có | Có | Có | Có | **Có** |
+| **Yêu cầu đổi / hủy ca** | Có | Có | Có | Có | Có | **Có** |
+| **Xác nhận ca từ quản lý** | Có | Có | Có | Có | Có | **Có** |
+| **Thông báo** | Có | Có | Có | Có | Có | **Có** |
+| **Giao diện đơn giản, dễ dùng** | Có (Trung bình) | Có | Có | Có | Có (Phức tạp) | **Có (ưu tiên)** |
+| **Phù hợp quán siêu nhỏ (<10 nhân viên)**| Có nhưng hạn chế | Có | Có | Có | Không có | **Có** |
+| **Ngôn ngữ tiếng Việt** | Không có | Không có | Không có | Không có | Không có | **Có** |
+| **Tính năng bảng lương / HR** | Có (nặng) | Có (nặng) | Có nhưng hạn chế | Có nhưng hạn chế | Có (nặng) | **Không có (ngoài phạm vi)** |
+| **Gói miễn phí** | Có nhưng hạn chế 14 ngày trial| Có | Có | Có nhưng hạn chế 14 ngày trial| Không có | **Có (định hướng)** |
 | **Giá khởi điểm** | $2.50/user/tháng | Miễn phí | Miễn phí | $15/tháng | $4.5/user/tháng | **—** |
 
-> **Chú thích:** ✅ Có | ⚠️ Có nhưng hạn chế | ❌ Không có
+
 
 ---
 
